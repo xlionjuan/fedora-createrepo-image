@@ -1,4 +1,4 @@
-FROM quay.io/fedora/fedora:45@sha256:fbe1575f6e7554c556c99aa0e5c3e6d587944b7d99e6d1cb82f4ad939f312e9f
+FROM quay.io/fedora/fedora:45@sha256:cb7fd37191c41f7585538a46eb16ebd54b22196bddc02c9820dbcc837578ffc9
 
 LABEL org.opencontainers.image.description="Simple container image just for create RPM and APT repo."
 
